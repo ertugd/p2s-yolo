@@ -1,5 +1,9 @@
 # P2S-YOLO: A Stride-4 Head and Staged Training for Small Object Detection in Remote Sensing Images
 
+![Detections on a DIOR test image](assets/detections.jpg)
+
+*DIOR test image, seed 0, confidence ≥ 0.25. Left: ground truth. Middle: YOLOv11n-control. Right: P2S-YOLO. Green: correct; red: false detection; yellow dashed: missed object. Image from the DIOR dataset (Li et al., 2020).*
+
 P2S-YOLO adds a stride-4 detection head, the **P2** head, to YOLOv11n (Ultralytics) and trains it in two **S**tages:
 
 1. **Stage 1.** YOLOv11n is trained on DIOR from the COCO-pre-trained weights.
